@@ -1,0 +1,1 @@
+Here's the information needed to access the Firebase Endpoint including each Endpoint Parameter, Request Payloads and Response.
